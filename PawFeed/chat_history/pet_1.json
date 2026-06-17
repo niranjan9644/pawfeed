@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "What should Bruno eat?"
+  },
+  {
+    "role": "assistant",
+    "content": "Regarding Bruno's diet, as a 3.0-year-old Golden Retriever Dog, it is best to feed high-quality protein-first food. Avoid giving grapes, onions, chocolate, or garlic, which are highly toxic. If you have specific dietary concerns, a vet visit is always safest!"
+  }
+]

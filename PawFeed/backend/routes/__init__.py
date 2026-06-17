@@ -1,0 +1,12 @@
+from .auth import router as auth_router
+from .pets import router as pets_router
+from .meals import router as meals_router
+from .nutrition import router as nutrition_router
+from .weight import router as weight_router
+from .health import router as health_router
+from .recipes import router as recipes_router
+from .stock import router as stock_router
+from .expenses import router as expenses_router
+from .journal import router as journal_router
+from .streaks import router as streaks_router
+from .ai import router as ai_router
